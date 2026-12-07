@@ -1,0 +1,1 @@
+{"version":3,"file":"physicalProducts.d.ts","sourceRoot":"","sources":["../../src/models/physicalProducts.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAE,MAAM,YAAY,CAAC;AAErC,qBAAa,eAAgB,SAAQ,OAAO;IACxC,MAAM,EAAE,MAAM,CAAC;IAEf,YAAY,GAAG,EAAC,MAAM,EAAE,IAAI,EAAC,MAAM,EAAE,KAAK,EAAC,MAAM,EAAE,MAAM,EAAC,MAAM,EAG/D;IACD,eAAe,IAAI,MAAM,CAExB;IACD,IAAI,eAAe,IAAI,MAAM,CAE5B;CACJ"}
